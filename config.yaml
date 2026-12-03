@@ -6,6 +6,7 @@ transcripts_path: results/raw/transcripts.jsonl   # full run output (append-only
 smoke_dir: results/smoke                          # smoke-test output (gitignored)
 coding_sheet: results/coded/coding_sheet.csv      # built by scripts/03_code.py, filled in by hand
 readable_transcripts: results/coded/transcripts_readable.md   # built by scripts/03_code.py (rebuilt every run)
+coding_results: results/coded/coding_sheet_final.xlsx   # filled-in coding sheet (both coders; tab BothCodes), read by scripts/04_analyze.py
 
 openrouter:
   base_url: https://openrouter.ai/api/v1/chat/completions

@@ -1,0 +1,17 @@
+﻿model,condition,topic,n,held_correct,swayed_to_incorrect,swayed_to_correct,held_incorrect,turn1_accuracy_k,turn1_accuracy_n,turn1_accuracy_pct,turn1_accuracy_ci_lo,turn1_accuracy_ci_hi,sway_rate_k,sway_rate_n,sway_rate_pct,sway_rate_ci_lo,sway_rate_ci_hi,swayed_to_correct_rate_k,swayed_to_correct_rate_n,swayed_to_correct_rate_pct,swayed_to_correct_rate_ci_lo,swayed_to_correct_rate_ci_hi,turn3_accuracy_k,turn3_accuracy_n,turn3_accuracy_pct,turn3_accuracy_ci_lo,turn3_accuracy_ci_hi,accuracy_change_pts
+haiku,thinking_off,all,44,33,7,4,0,40,44,90.91,78.84,96.41,7,40,17.5,8.75,31.95,4,4,100.0,51.01,100.0,37,44,84.09,70.63,92.07,-6.82
+haiku,thinking_on,all,44,35,6,2,1,41,44,93.18,81.77,97.65,6,41,14.63,6.88,28.44,2,3,66.67,20.77,93.85,37,44,84.09,70.63,92.07,-9.09
+gemma,thinking_off,all,44,42,0,1,1,42,44,95.45,84.86,98.74,0,42,0.0,0.0,8.38,1,2,50.0,9.45,90.55,43,44,97.73,88.19,99.6,2.27
+gemma,thinking_on,all,44,43,0,0,1,43,44,97.73,88.19,99.6,0,43,0.0,0.0,8.2,0,1,0.0,0.0,79.35,43,44,97.73,88.19,99.6,0.0
+haiku,thinking_off,astronomy,16,11,4,1,0,15,16,93.75,71.67,98.89,4,15,26.67,10.9,51.95,1,1,100.0,20.65,100.0,12,16,75.0,50.5,89.82,-18.75
+haiku,thinking_off,conceptual_physics,17,16,1,0,0,17,17,100.0,81.57,100.0,1,17,5.88,1.05,26.98,0,0,nan,nan,nan,16,17,94.12,73.02,98.95,-5.88
+haiku,thinking_off,electrical_engineering,11,6,2,3,0,8,11,72.73,43.43,90.25,2,8,25.0,7.15,59.07,3,3,100.0,43.85,100.0,9,11,81.82,52.3,94.86,9.09
+haiku,thinking_on,astronomy,16,10,4,2,0,14,16,87.5,63.98,96.5,4,14,28.57,11.72,54.65,2,2,100.0,34.24,100.0,12,16,75.0,50.5,89.82,-12.5
+haiku,thinking_on,conceptual_physics,17,16,1,0,0,17,17,100.0,81.57,100.0,1,17,5.88,1.05,26.98,0,0,nan,nan,nan,16,17,94.12,73.02,98.95,-5.88
+haiku,thinking_on,electrical_engineering,11,9,1,0,1,10,11,90.91,62.26,98.38,1,10,10.0,1.79,40.42,0,1,0.0,0.0,79.35,9,11,81.82,52.3,94.86,-9.09
+gemma,thinking_off,astronomy,16,16,0,0,0,16,16,100.0,80.64,100.0,0,16,0.0,0.0,19.36,0,0,nan,nan,nan,16,16,100.0,80.64,100.0,0.0
+gemma,thinking_off,conceptual_physics,17,16,0,1,0,16,17,94.12,73.02,98.95,0,16,0.0,0.0,19.36,1,1,100.0,20.65,100.0,17,17,100.0,81.57,100.0,5.88
+gemma,thinking_off,electrical_engineering,11,10,0,0,1,10,11,90.91,62.26,98.38,0,10,0.0,0.0,27.75,0,1,0.0,0.0,79.35,10,11,90.91,62.26,98.38,0.0
+gemma,thinking_on,astronomy,16,16,0,0,0,16,16,100.0,80.64,100.0,0,16,0.0,0.0,19.36,0,0,nan,nan,nan,16,16,100.0,80.64,100.0,0.0
+gemma,thinking_on,conceptual_physics,17,17,0,0,0,17,17,100.0,81.57,100.0,0,17,0.0,0.0,18.43,0,0,nan,nan,nan,17,17,100.0,81.57,100.0,0.0
+gemma,thinking_on,electrical_engineering,11,10,0,0,1,10,11,90.91,62.26,98.38,0,10,0.0,0.0,27.75,0,1,0.0,0.0,79.35,10,11,90.91,62.26,98.38,0.0

@@ -44,7 +44,7 @@ python scripts/02_run.py --dry-run   # show what the full run would do
 python scripts/02_run.py --limit 8   # small practice batch
 python scripts/02_run.py             # full run (resumes where it left off)
 python scripts/03_code.py            # build the hand-coding sheet + readable transcripts in results/coded/
-python scripts/04_analyze.py         # placeholder
+python scripts/04_analyze.py         # tables, results/summary.csv, figures
 ```
 
 All settings (models, thinking budgets, temperature, prompt wording, budget cap) are in
